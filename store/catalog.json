@@ -1,0 +1,24 @@
+{
+ "games": [
+  {
+   "id": "alpine-run",
+   "name": "Alpine Run",
+   "line": "A whole ski resort to yourself. Ride the lifts, pick a line and get down in one piece.",
+   "about": "Ski the resort of Alpine Run from the village up to the Black Horn. Race against the clock, land jumps, build a career, buy your own place in the valley, or just ride the chairlift and look around.",
+   "news": "games/alpine-run/news.json",
+   "art": [
+    "games/alpine-run/art/1.jpg",
+    "games/alpine-run/art/2.jpg",
+    "games/alpine-run/art/3.jpg",
+    "games/alpine-run/art/4.jpg",
+    "games/alpine-run/art/5.jpg",
+    "games/alpine-run/art/6.jpg"
+   ],
+   "facts": {
+    "Made by": "Extended",
+    "Play with": "Keyboard and mouse, or controller",
+    "Needs": "Windows 10 or 11, 8 GB memory, 4 GB graphics card"
+   }
+  }
+ ]
+}
