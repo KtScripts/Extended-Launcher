@@ -1,7 +1,7 @@
 {
- "version": "1.1",
- "manifest": "games/alpine-run/1.1.json",
- "manifestHash": "dd27325faa1226629403e861b0dfce3caeeebc9f2951d8872e6d82c76e8216fd",
- "size": 1321092546,
- "download": 1139136626
+ "version": "1.2",
+ "manifest": "games/alpine-run/1.2.json",
+ "manifestHash": "998b938a4f0f1d67003f7f1e391e065745903f960bbbf7b4f7d5e82215ec5b57",
+ "size": 1375576297,
+ "download": 1193574106
 }

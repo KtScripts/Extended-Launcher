@@ -1,5 +1,21 @@
 [
  {
+  "name": "Somebody lives in the mountain",
+  "date": "30 December",
+  "lines": [
+   "There is a wooden door in the rock near Sunrise Ridge. Skis off, look at it, press E, and mind your feet.",
+   "Whoever sleeps in there wakes up easily. Crouch with C, hide when he looks up, and see what is in his drawer.",
+   "Esc, Outfit locker: put on any outfit you own, wherever you are.",
+   "Skiing feels new: quicker edges, deeper turns that keep their speed, a lower camera that looks into the turn, faster flips and spins.",
+   "A turn in the air stays where you leave it.",
+   "Taxis take you to the resort, your home and the houses. Call one with the phone or from Esc.",
+   "Every car has a driver, and people stay off the road.",
+   "Trousers, jackets, gloves and masks were repaired: nothing shows through any more.",
+   "Windows no longer flash far away, trees keep their snow, and the map no longer blinks blue.",
+   "The Ski Area sign hangs free under its arch, street lamps stand clear of the balconies, and no rail or post blocks a footpath."
+  ]
+ },
+ {
   "name": "A home on the hill",
   "date": "30 December",
   "lines": [
